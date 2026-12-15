@@ -1,10 +1,11 @@
-# i-love-me.ru
+# Лендинг mesoestetic перенесён
 
-Сайт справочника mesoestetic (GitHub Pages).
+Основные адреса:
 
-- `/` — страница скачивания приложения (вариант «Орбита»), собирается скриптом `tools/build_landing.py` из данных справочника `grudnyaks/mesoestetic-guide_ru`.
-- `/diagnostika/` — диагностика age element (в работе).
-- `/brand/` — о бренде (в работе).
-- `img/` — экраны приложения, иконки, превью для соцсетей.
+- https://gru-pro.ru/mesoestetic/
+- https://gru-pro.ru/mesoestetic/brand/
+- https://gru-pro.ru/mesoestetic/diagnostika/
 
-Справочник (веб-версия) — app.i-love-me.ru, репозиторий `mesoestetic-guide_ru`.
+Этот репозиторий сохраняет перенаправления со старых страниц. Исходники и материалы лендинга находятся в `grudnyaks/gru-pro`, папка `mesoestetic/`.
+
+Веб-приложение справочника: https://grudnyaks.github.io/mesoestetic-guide_ru/ (репозиторий `mesoestetic-guide_ru`).
